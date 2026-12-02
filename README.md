@@ -75,6 +75,17 @@ My research focuses on **invisible image watermarking**, **steganography**, and 
   <sub>2024 · Published Article · Applied and Computational Engineering 93 (1), 105–113 &nbsp; / &nbsp; <a href="https://scholar.google.com/scholar?oi=bibs&amp;hl=zh-CN&amp;cites=3096555243794647317">Cited by 7</a> · <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=GN3ipIUAAAAJ&amp;citation_for_view=GN3ipIUAAAAJ:u-x6o8ySG0sC">Scholar</a></sub>
 </p>
 
+## Security disclosures
+
+CVE records credit **Huaike** as the reporter · CNA: **VulDB** · Published **2026-11-30**.
+
+| CVE | Product & vulnerability | CVSS 3.1 | CVSS 4.0 | Report |
+| :-- | :-- | :-- | :-- | :-- |
+| [CVE-2026-138429](https://www.cve.org/CVERecord?id=CVE-2026-138429) | **pgweb** · Missing authentication for a critical API function | **7.3 High** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce) |
+| [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) | **kodbox** · Server-side request forgery (SSRF) | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf) |
+
+<sub>CNA ratings checked 2026-12-02. Source records: [CVE-2026-138429](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138429.json) · [CVE-2026-138431](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138431.json).</sub>
+
 ## Collaborators
 
 Coauthorship across the **6 works listed here** · **17 collaborators**.

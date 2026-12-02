@@ -95,6 +95,33 @@ def publication(paper, scholar, own_name):
 </p>'''
 
 
+def security_disclosures(profile):
+    disclosures = profile.get("securityDisclosures", [])
+    if not disclosures:
+        return ""
+    rows = []
+    for item in disclosures:
+        score31, score40 = item['cvss31'], item['cvss40']
+        rows.append(
+            f"| [{item['id']}]({item['recordUrl']}) | **{item['product']}** · {item['title']} | "
+            f"**{score31['score']:.1f} {score31['severity']}** | {score40['score']:.1f} {score40['severity']} | "
+            f"[Disclosure]({item['reportUrl']}) |"
+        )
+    checked = max(item['checked'] for item in disclosures)
+    sources = " · ".join(f"[{item['id']}]({item['sourceUrl']})" for item in disclosures)
+    return f'''## Security disclosures
+
+CVE records credit **Huaike** as the reporter · CNA: **VulDB** · Published **2026-11-30**.
+
+| CVE | Product & vulnerability | CVSS 3.1 | CVSS 4.0 | Report |
+| :-- | :-- | :-- | :-- | :-- |
+{chr(10).join(rows)}
+
+<sub>CNA ratings checked {checked}. Source records: {sources}.</sub>
+
+'''
+
+
 def main():
     profile = json.loads((DATA / "profile.json").read_text(encoding="utf-8"))
     scholar = json.loads((DATA / "scholar.json").read_text(encoding="utf-8"))
@@ -190,7 +217,7 @@ My research focuses on **invisible image watermarking**, **steganography**, and 
 
 {(chr(10) * 2).join(sections)}
 
-## Collaborators
+{security_disclosures(profile)}## Collaborators
 
 Coauthorship across the **{len(papers)} works listed here** · **{len(coauthors)} collaborators**.
 

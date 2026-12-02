@@ -177,5 +177,56 @@
       ],
       "icon": "🛡️"
     }
+  ],
+  "securityDisclosures": [
+    {
+      "id": "CVE-2026-138429",
+      "product": "pgweb",
+      "title": "Missing authentication for a critical API function",
+      "summary": "Missing authentication in the RunQuery API allows remote access to database query functionality.",
+      "weaknesses": [
+        "CWE-306",
+        "CWE-287"
+      ],
+      "reporter": "Huaike",
+      "cna": "VulDB",
+      "published": "2026-11-30",
+      "checked": "2026-12-02",
+      "cvss31": {
+        "score": 7.3,
+        "severity": "High"
+      },
+      "cvss40": {
+        "score": 6.9,
+        "severity": "Medium"
+      },
+      "recordUrl": "https://www.cve.org/CVERecord?id=CVE-2026-138429",
+      "sourceUrl": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138429.json",
+      "reportUrl": "https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce"
+    },
+    {
+      "id": "CVE-2026-138431",
+      "product": "kodbox",
+      "title": "Server-side request forgery (SSRF)",
+      "summary": "Server-side request forgery in the Explorer fileGet handler permits attacker-controlled server requests.",
+      "weaknesses": [
+        "CWE-918"
+      ],
+      "reporter": "Huaike",
+      "cna": "VulDB",
+      "published": "2026-11-30",
+      "checked": "2026-12-02",
+      "cvss31": {
+        "score": 5.3,
+        "severity": "Medium"
+      },
+      "cvss40": {
+        "score": 6.9,
+        "severity": "Medium"
+      },
+      "recordUrl": "https://www.cve.org/CVERecord?id=CVE-2026-138431",
+      "sourceUrl": "https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138431.json",
+      "reportUrl": "https://github.com/QiLiLab/kodbox-unauthenticated-ssrf"
+    }
   ]
 }
