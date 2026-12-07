@@ -77,14 +77,15 @@ My research focuses on **invisible image watermarking**, **steganography**, and 
 
 ## Security disclosures
 
-CVE records credit **Huaike** as the reporter · CNA: **VulDB** · Published **2026-11-30**.
+CVE records credit **Huaike** as the reporter · CNA: **VulDB**.
 
-| CVE | Product & vulnerability | CVSS 3.1 | CVSS 4.0 | Report |
-| :-- | :-- | :-- | :-- | :-- |
-| [CVE-2026-138429](https://www.cve.org/CVERecord?id=CVE-2026-138429) | **pgweb** · Missing authentication for a critical API function | **7.3 High** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce) |
-| [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) | **kodbox** · Server-side request forgery (SSRF) | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf) |
+| CVE | Product & vulnerability | Published | CVSS 3.1 | CVSS 4.0 | Report |
+| :-- | :-- | :-- | :-- | :-- | :-- |
+| [CVE-2026-144509](https://www.cve.org/CVERecord?id=CVE-2026-144509) | **WPDM Premium Packages** · Missing authorization in subscription activation · Fixed in **7.3.1** | 2026-12-04 | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/wpdm-premium-packages-unauthenticated-subscription-activation) |
+| [CVE-2026-138429](https://www.cve.org/CVERecord?id=CVE-2026-138429) | **pgweb** · Missing authentication for a critical API function | 2026-11-30 | **7.3 High** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/pgweb-unauthenticated-sql-rce) |
+| [CVE-2026-138431](https://www.cve.org/CVERecord?id=CVE-2026-138431) | **kodbox** · Server-side request forgery (SSRF) | 2026-11-30 | **5.3 Medium** | 6.9 Medium | [Disclosure](https://github.com/QiLiLab/kodbox-unauthenticated-ssrf) |
 
-<sub>CNA ratings checked 2026-12-02. Source records: [CVE-2026-138429](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138429.json) · [CVE-2026-138431](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138431.json).</sub>
+<sub>CNA source records and check dates: [CVE-2026-144509](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/144xxx/CVE-2026-144509.json) (checked 2026-12-07) · [CVE-2026-138429](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138429.json) (checked 2026-12-02) · [CVE-2026-138431](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/138xxx/CVE-2026-138431.json) (checked 2026-12-02).</sub>
 
 ## Collaborators
 

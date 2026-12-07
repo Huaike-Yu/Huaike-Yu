@@ -102,22 +102,22 @@ def security_disclosures(profile):
     rows = []
     for item in disclosures:
         score31, score40 = item['cvss31'], item['cvss40']
+        fixed = f" · Fixed in **{item['fixedVersion']}**" if item.get('fixedVersion') else ""
         rows.append(
-            f"| [{item['id']}]({item['recordUrl']}) | **{item['product']}** · {item['title']} | "
+            f"| [{item['id']}]({item['recordUrl']}) | **{item['product']}** · {item['title']}{fixed} | {item['published']} | "
             f"**{score31['score']:.1f} {score31['severity']}** | {score40['score']:.1f} {score40['severity']} | "
             f"[Disclosure]({item['reportUrl']}) |"
         )
-    checked = max(item['checked'] for item in disclosures)
-    sources = " · ".join(f"[{item['id']}]({item['sourceUrl']})" for item in disclosures)
+    sources = " · ".join(f"[{item['id']}]({item['sourceUrl']}) (checked {item['checked']})" for item in disclosures)
     return f'''## Security disclosures
 
-CVE records credit **Huaike** as the reporter · CNA: **VulDB** · Published **2026-11-30**.
+CVE records credit **Huaike** as the reporter · CNA: **VulDB**.
 
-| CVE | Product & vulnerability | CVSS 3.1 | CVSS 4.0 | Report |
-| :-- | :-- | :-- | :-- | :-- |
+| CVE | Product & vulnerability | Published | CVSS 3.1 | CVSS 4.0 | Report |
+| :-- | :-- | :-- | :-- | :-- | :-- |
 {chr(10).join(rows)}
 
-<sub>CNA ratings checked {checked}. Source records: {sources}.</sub>
+<sub>CNA source records and check dates: {sources}.</sub>
 
 '''
 
