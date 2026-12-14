@@ -41,6 +41,26 @@
   ],
   "publications": [
     {
+      "id": "igar",
+      "title": "IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints",
+      "authors": [
+        "Huaike Yu",
+        "Jidong Yang",
+        "Qi Li",
+        "Yuantian Miao",
+        "Chunpeng Wang"
+      ],
+      "year": 2026,
+      "venue": "IEEE Signal Processing Letters",
+      "status": "Accepted",
+      "url": "",
+      "tags": [
+        "Watermark Removal",
+        "Diffusion Inversion"
+      ],
+      "icon": "📄"
+    },
+    {
       "id": "push-pull",
       "title": "Where Does the Watermark Hide? Push-Pull Disentanglement for Invisible Watermark Removal",
       "authors": [

@@ -29,11 +29,17 @@ My research focuses on **invisible image watermarking**, **steganography**, and 
     <img alt="Google Scholar: citations 8, h-index 1, i10-index 0" src="./assets/scholar-light-460ebfe0a2.svg" width="460">
   </picture></a>
 
-<sub>Google Scholar snapshot · checked 2026-10-30 · citation counts may change. The six works below include five preprints and one published article.</sub>
+<sub>Google Scholar snapshot · checked 2026-10-30 · citation counts may change. Works listed below: 1 accepted paper · 1 published article · 5 preprints.</sub>
 
 ## Research by topic
 
 ### Image watermarking
+
+<p>
+  <strong>IGAR: Latent Editing with Inversion Guidance for Invisible Image Watermark Removal under Quality Constraints</strong><br>
+  <sub><strong>Huaike Yu</strong>, J. Yang, Q. Li, Y. Miao, C. Wang</sub><br>
+  <sub>2026 · <strong>Accepted</strong> · IEEE Signal Processing Letters &nbsp; / &nbsp; Citations: — · <a href="https://scholar.google.com/scholar?q=%22IGAR%3A+Latent+Editing+with+Inversion+Guidance+for+Invisible+Image+Watermark+Removal+under+Quality+Constraints%22">Scholar</a></sub>
+</p>
 
 <p>
   <strong><a href="https://arxiv.org/abs/2609.31722">Where Does the Watermark Hide? Push-Pull Disentanglement for Invisible Watermark Removal</a></strong><br>
@@ -89,15 +95,15 @@ CVE records credit **Huaike** as the reporter · CNA: **VulDB**.
 
 ## Collaborators
 
-Coauthorship across the **6 works listed here** · **17 collaborators**.
+Coauthorship across the **7 works listed here** · **17 collaborators**.
 
 | Frequent coauthor | Shared works |
 | :-- | --: |
-| [Jidong Yang](https://scholar.google.com/citations?user=WyLuUBwAAAAJ&hl=zh-CN) | 6 |
-| [Qi Li](https://scholar.google.com/citations?user=hADn5wwAAAAJ&hl=zh-CN) | 5 |
-| [Chunpeng Wang](https://scholar.google.com/citations?user=Ngnu9O0AAAAJ&hl=zh-CN) | 5 |
+| [Jidong Yang](https://scholar.google.com/citations?user=WyLuUBwAAAAJ&hl=zh-CN) | 7 |
+| [Qi Li](https://scholar.google.com/citations?user=hADn5wwAAAAJ&hl=zh-CN) | 6 |
+| [Chunpeng Wang](https://scholar.google.com/citations?user=Ngnu9O0AAAAJ&hl=zh-CN) | 6 |
 | [Suo Gao](https://scholar.google.com/citations?user=r97kVgoAAAAJ&hl=zh-CN) | 5 |
-| Yuantian Miao | 3 |
+| Yuantian Miao | 4 |
 | Xiao Chen | 3 |
 | Bin Ma | 3 |
 | Herbert Ho-Ching Iu | 2 |

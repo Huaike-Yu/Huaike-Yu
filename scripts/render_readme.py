@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
 DATA = ROOT / "data"
 GROUPS = [
-    ("Image watermarking", ["push-pull", "one-prompt", "disentangle-drop", "survey"]),
+    ("Image watermarking", ["igar", "push-pull", "one-prompt", "disentangle-drop", "survey"]),
     ("Steganography", ["style-cover"]),
     ("Large language model security", ["llm-security"]),
 ]
@@ -88,10 +88,16 @@ def publication(paper, scholar, own_name):
     citation_label = f'<a href="{escape(citation_url, quote=True)}">Cited by {citation}</a>' if citation_url else f"Citations: {citation}"
     search = record.get("source_url") or scholar_search(paper["title"])
     venue = paper["venue"]
+    title = escape(paper['title'])
+    if paper.get('url'):
+        title = f'<a href="{escape(paper["url"], quote=True)}">{title}</a>'
+    status = escape(paper['status'])
+    if paper['status'] == 'Accepted':
+        status = f'<strong>{status}</strong>'
     return f'''<p>
-  <strong><a href="{escape(paper['url'], quote=True)}">{escape(paper['title'])}</a></strong><br>
+  <strong>{title}</strong><br>
   <sub>{authors}</sub><br>
-  <sub>{paper['year']} · {escape(paper['status'])} · {escape(venue)} &nbsp; / &nbsp; {citation_label} · <a href="{escape(search, quote=True)}">Scholar</a></sub>
+  <sub>{paper['year']} · {status} · {escape(venue)} &nbsp; / &nbsp; {citation_label} · <a href="{escape(search, quote=True)}">Scholar</a></sub>
 </p>'''
 
 
@@ -137,6 +143,12 @@ def main():
     papers = {paper["id"]: paper for paper in profile["publications"]}
     grouped_ids = [key for _, keys in GROUPS for key in keys]
     assert len(grouped_ids) == len(set(grouped_ids)) and set(grouped_ids) == set(papers)
+    status_counts = Counter(paper['status'] for paper in papers.values())
+    status_labels = [('Accepted', 'accepted paper'), ('Published Article', 'published article'), ('Preprint', 'preprint')]
+    work_summary = ' · '.join(
+        f"{status_counts[status]} {label}{'s' if status_counts[status] != 1 else ''}"
+        for status, label in status_labels if status_counts[status]
+    )
 
     scholar_assets = {}
     for dark in (False, True):
@@ -211,7 +223,7 @@ My research focuses on **invisible image watermarking**, **steganography**, and 
 
 {scholar_picture}
 
-<sub>{scholar_note} The six works below include five preprints and one published article.</sub>
+<sub>{scholar_note} Works listed below: {work_summary}.</sub>
 
 ## Research by topic
 

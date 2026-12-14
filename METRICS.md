@@ -33,8 +33,9 @@ h-index/i10-index from a partial publication list. Preserve the source's own val
 
 ## Coauthorship
 
-Coauthor counts are calculated from the six supplied publication records,
-excluding Huaike Yu. Each person is counted once per work. These counts describe
+Coauthor counts are calculated from the publication records in `data/profile.json`,
+including accepted papers and preprints, and excluding Huaike Yu. Each person is
+counted once per work. These counts describe
 the included records, rather than a complete Google Scholar collaboration graph.
 Author order is preserved on each paper; the profile owner's name is bold.
 The four coauthor profile links in `data/scholar.json` were verified from the
