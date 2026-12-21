@@ -128,6 +128,39 @@ CVE records credit **Huaike** as the reporter · CNA: **VulDB**.
 '''
 
 
+def research_record(profile):
+    projects = "\n".join(
+        f"| **{p['title']}**<br><sub>{p['titleZh']}</sub> | {p['program']} | {p['period']} | "
+        f"CNY {p['fundingCny']:,} | {p['role']} |"
+        for p in profile["fundedProjects"]
+    )
+    patents = "\n".join(
+        f"- **{p['title']}** · `{p['applicationNumber']}`<br><sub>{p['titleZh']}</sub>"
+        for p in profile["patentApplications"]
+    )
+    honors = "\n".join(
+        f"- **{a['title']}** · {a['organization']}, {a['year']}<br>{a['work']}<br><sub>{a['workZh']}</sub>"
+        for a in profile["honors"]
+    )
+    return f'''## Projects & recognition
+
+### Funded research projects
+
+| Project | Program | Project period | Total project funding | Role |
+| :-- | :-- | :-- | --: | :-- |
+{projects}
+
+### Invention patent applications
+
+{patents}
+
+### Honors & awards
+
+{honors}
+
+'''
+
+
 def main():
     profile = json.loads((DATA / "profile.json").read_text(encoding="utf-8"))
     scholar = json.loads((DATA / "scholar.json").read_text(encoding="utf-8"))
@@ -229,7 +262,7 @@ My research focuses on **invisible image watermarking**, **steganography**, and 
 
 {(chr(10) * 2).join(sections)}
 
-{security_disclosures(profile)}## Collaborators
+{research_record(profile)}{security_disclosures(profile)}## Collaborators
 
 Coauthorship across the **{len(papers)} works listed here** · **{len(coauthors)} collaborators**.
 

@@ -81,6 +81,27 @@ My research focuses on **invisible image watermarking**, **steganography**, and 
   <sub>2024 · Published Article · Applied and Computational Engineering 93 (1), 105–113 &nbsp; / &nbsp; <a href="https://scholar.google.com/scholar?oi=bibs&amp;hl=zh-CN&amp;cites=3096555243794647317">Cited by 7</a> · <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=GN3ipIUAAAAJ&amp;citation_for_view=GN3ipIUAAAAJ:u-x6o8ySG0sC">Scholar</a></sub>
 </p>
 
+## Projects & recognition
+
+### Funded research projects
+
+| Project | Program | Project period | Total project funding | Role |
+| :-- | :-- | :-- | --: | :-- |
+| **Key Techniques for Highly Covert Image Steganography via Stylized Camouflage**<br><sub>基于风格化伪装的高隐蔽图像隐写关键技术研究</sub> | National Natural Science Foundation of China (NSFC) | Jan 2026 – Dec 2028 | CNY 300,000 | Core Team Member |
+| **Face Forgery Detection with Strong Generalization Using Quaternion Orthogonal Moments**<br><sub>基于四元数正交矩的强泛化人脸伪造检测方法研究</sub> | National Natural Science Foundation of China (NSFC) | Jan 2026 – Dec 2026 | CNY 300,000 | Core Team Member |
+| **Blockchain-Based Technologies for Reliable Supervision of Regional Equity Markets**<br><sub>基于区块链的区域性股权市场可靠监管技术研究</sub> | National Key Research and Development Program of China | Jan 2022 – Dec 2024 | CNY 15,000,000 | Core Team Member |
+| **Development and Industrialization of an Integrated Platform for Monitoring Sensitive Online Information**<br><sub>网络敏感信息一体化综合监测平台研发及产业化</sub> | Shandong Provincial Enterprise Innovation Project | Jul 2023 – Jul 2025 | CNY 4,000,000 | Core Team Member |
+| **Key Techniques for Image Steganography via Stylized Camouflage**<br><sub>风格化伪装图像隐写关键技术研究</sub> | Shandong Provincial Research Base and Talent Program | Jul 2024 – Jul 2026 | CNY 50,000 | Core Team Member |
+
+### Invention patent applications
+
+- **Progressive Image Reconstruction for Disrupting Invisible Watermarks** · `CN202611737640.X`<br><sub>面向不可见水印扰乱的渐进式图像重建方法</sub>
+- **Image Encryption Scheme Based on a 2D-HSCM Chaotic System** · `CN202633562621.X`<br><sub>一种基于2D-HSCM混沌系统的图像加密方案</sub>
+
+### Honors & awards
+
+- **First Prize, Jinan Outstanding Natural Science Academic Achievements** · Jinan Association for Science and Technology, 2023<br>Key Theoretical Research on Stylized Steganographic Image Generation Using Invertible Neural Networks<br><sub>基于可逆神经网络的风格化隐写图像生成关键理论研究</sub>
+
 ## Security disclosures
 
 CVE records credit **Huaike** as the reporter · CNA: **VulDB**.
